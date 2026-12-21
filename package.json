@@ -1731,7 +1731,7 @@
         "@mui/utils": "^5.17.1",
         "@segment/analytics-node": "^2.1.3",
         "@sentry/node": "^9.40.0",
-        "@speed-highlight/core": "^1.2.7",
+        "@speed-highlight/core": "^2.2.3",
         "@vscode/codicons": "^0.0.44",
         "@vscode/webview-ui-toolkit": "^1.4.0",
         "adm-zip": "^0.5.16",
